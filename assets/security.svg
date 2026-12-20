@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="216" viewBox="0 0 1200 216" role="img" aria-label="Security and engineering">
+  <title>Security and engineering</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050814"/>
+      <stop offset=".55" stop-color="#081026"/>
+      <stop offset="1" stop-color="#0d0620"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00cfff"/>
+      <stop offset=".55" stop-color="#2f7bff"/>
+      <stop offset="1" stop-color="#8b3dff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1430"/>
+      <stop offset="1" stop-color="#070a1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2f7bff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2f7bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="213" rx="18" fill="url(#bg)" stroke="url(#accent)" stroke-opacity=".55" stroke-width="2"/>
+  <ellipse cx="1060" cy="196" rx="300" ry="130" fill="url(#glow)"/>
+  <path d="M28 202 L96 202 L118 186" fill="none" stroke="#00cfff" stroke-opacity=".45" stroke-width="2"/>
+<path d="M58 23.900000000000002 L76.7 31.55 V49.4 C76.7 61.3 68.2 67.25 58 71.5 C47.8 67.25 39.3 61.3 39.3 49.4 V31.55 Z" fill="none" stroke="#00cfff" stroke-width="2.975" stroke-linejoin="round"/><path d="M50.35 46.85 l5.1 5.1 l10.2 -11.049999999999999" fill="none" stroke="#00cfff" stroke-width="2.975" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="58" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#eef3ff" text-anchor="start" letter-spacing="1" >SECURITY &amp; ENGINEERING</text>
+  <line x1="548" y1="48" x2="1140" y2="48" stroke="#2f7bff" stroke-opacity=".45" stroke-width="1.5"/>
+  <text x="54" y="116" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#eef3ff" text-anchor="start" >Foco em desenvolvimento seguro, prevenção de vulnerabilidades,</text>
+  <text x="54" y="148" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#eef3ff" text-anchor="start" >boas práticas de AppSec e testes autorizados.</text>
+  <path d="M838 78.6 L879.8 95.7 V135.6 C879.8 162.2 860.8 175.5 838 185.0 C815.2 175.5 796.2 162.2 796.2 135.6 V95.7 Z" fill="none" stroke="#00cfff" stroke-width="6.6499999999999995" stroke-linejoin="round"/><rect x="820.9" y="124.2" width="34.199999999999996" height="28.5" rx="5.699999999999999" fill="#00cfff"/><path d="M826.6 124.2 v-11.399999999999999 a11.399999999999999 11.399999999999999 0 0 1 22.799999999999997 0 v11.399999999999999" fill="none" stroke="#00cfff" stroke-width="5.699999999999999"/><circle cx="838" cy="137.5" r="4.9399999999999995" fill="#081026"/>
+  <line x1="918" y1="84" x2="918" y2="188" stroke="#2f7bff" stroke-opacity=".4" stroke-width="1.5"/>
+  <path d="M940 97 l6 6 l11 -12" fill="none" stroke="#00cfff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="968" y="105" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" fill="#c7d2e8" text-anchor="start" >Secure Development</text>
+  <path d="M940 127 l6 6 l11 -12" fill="none" stroke="#00cfff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="968" y="135" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" fill="#c7d2e8" text-anchor="start" >Threat Modeling</text>
+  <path d="M940 157 l6 6 l11 -12" fill="none" stroke="#00cfff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="968" y="165" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" fill="#c7d2e8" text-anchor="start" >Security Testing</text>
+  <path d="M940 187 l6 6 l11 -12" fill="none" stroke="#00cfff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="968" y="195" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="400" fill="#c7d2e8" text-anchor="start" >Best Practices</text>
+</svg>

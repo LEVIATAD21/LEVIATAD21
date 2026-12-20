@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-label="Tech stack">
+  <title>Tech stack</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050814"/>
+      <stop offset=".55" stop-color="#081026"/>
+      <stop offset="1" stop-color="#0d0620"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00cfff"/>
+      <stop offset=".55" stop-color="#2f7bff"/>
+      <stop offset="1" stop-color="#8b3dff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1430"/>
+      <stop offset="1" stop-color="#070a1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2f7bff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2f7bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="279" rx="18" fill="url(#bg)" stroke="url(#accent)" stroke-opacity=".55" stroke-width="2"/>
+  <ellipse cx="1060" cy="262" rx="300" ry="130" fill="url(#glow)"/>
+  <path d="M28 268 L96 268 L118 252" fill="none" stroke="#00cfff" stroke-opacity=".45" stroke-width="2"/>
+<path d="M58 30 L80 41 L58 52 L36 41 Z" fill="none" stroke="#00cfff" stroke-width="3" stroke-linejoin="round"/><path d="M58 43 L80 54 L58 65 L36 54 Z" fill="none" stroke="#00cfff" stroke-width="3" stroke-linejoin="round"/><path d="M58 56 L80 67 L58 78 L36 67 Z" fill="none" stroke="#00cfff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="96" y="58" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#eef3ff" text-anchor="start" letter-spacing="1" >TECH STACK</text>
+  <line x1="308" y1="48" x2="1140" y2="48" stroke="#2f7bff" stroke-opacity=".45" stroke-width="1.5"/>
+  <rect x="32" y="84" width="176" height="168" rx="14" fill="url(#card)" stroke="url(#accent)" stroke-opacity=".75" stroke-width="1.8"/>
+  <rect x="100.0" y="106" width="40" height="13" rx="3" fill="none" stroke="#00cfff" stroke-width="3"/><circle cx="108.0" cy="112.5" r="2.6" fill="#00cfff"/><line x1="116.0" y1="112.5" x2="132.0" y2="112.5" stroke="#00cfff" stroke-width="3"/><rect x="100.0" y="123" width="40" height="13" rx="3" fill="none" stroke="#00cfff" stroke-width="3"/><circle cx="108.0" cy="129.5" r="2.6" fill="#00cfff"/><line x1="116.0" y1="129.5" x2="132.0" y2="129.5" stroke="#00cfff" stroke-width="3"/><rect x="100.0" y="140" width="40" height="13" rx="3" fill="none" stroke="#00cfff" stroke-width="3"/><circle cx="108.0" cy="146.5" r="2.6" fill="#00cfff"/><line x1="116.0" y1="146.5" x2="132.0" y2="146.5" stroke="#00cfff" stroke-width="3"/>
+  <text x="120.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#eef3ff" text-anchor="middle" >Backend &amp; APIs</text>
+  <text x="120.0" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >Node.js • Python</text>
+  <text x="120.0" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >NestJS • FastAPI</text>
+  <rect x="224" y="84" width="176" height="168" rx="14" fill="url(#card)" stroke="url(#accent)" stroke-opacity=".75" stroke-width="1.8"/>
+  <rect x="288.0" y="110" width="48" height="32" rx="3" fill="none" stroke="#00cfff" stroke-width="3.5"/><path d="M282.0 150 L342.0 150 L336.0 142 L288.0 142 Z" fill="none" stroke="#00cfff" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="312.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#eef3ff" text-anchor="middle" >Frontend</text>
+  <text x="312.0" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >React • Next.js</text>
+  <text x="312.0" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >TypeScript</text>
+  <rect x="416" y="84" width="176" height="168" rx="14" fill="url(#card)" stroke="url(#accent)" stroke-opacity=".75" stroke-width="1.8"/>
+  <rect x="491.0" y="104" width="26" height="48" rx="5" fill="none" stroke="#00cfff" stroke-width="3.5"/><line x1="499.0" y1="145" x2="509.0" y2="145" stroke="#00cfff" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="504.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#eef3ff" text-anchor="middle" >Mobile</text>
+  <text x="504.0" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >React Native</text>
+  <text x="504.0" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >Expo</text>
+  <rect x="608" y="84" width="176" height="168" rx="14" fill="url(#card)" stroke="url(#accent)" stroke-opacity=".75" stroke-width="1.8"/>
+  <ellipse cx="696.0" cy="112" rx="20" ry="8" fill="none" stroke="#00cfff" stroke-width="3.5"/><path d="M676.0 112 V144 a20 8 0 0 0 40 0 V112" fill="none" stroke="#00cfff" stroke-width="3.5"/><path d="M676.0 128 a20 8 0 0 0 40 0" fill="none" stroke="#00cfff" stroke-width="3.5"/>
+  <text x="696.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#eef3ff" text-anchor="middle" >Databases</text>
+  <text x="696.0" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >PostgreSQL</text>
+  <text x="696.0" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >SQLite</text>
+  <rect x="800" y="84" width="176" height="168" rx="14" fill="url(#card)" stroke="url(#accent)" stroke-opacity=".75" stroke-width="1.8"/>
+  <path d="M888.0 102.0 L910.0 111.0 V132.0 C910.0 146.0 900.0 153.0 888.0 158.0 C876.0 153.0 866.0 146.0 866.0 132.0 V111.0 Z" fill="none" stroke="#00cfff" stroke-width="3.5" stroke-linejoin="round"/><path d="M879.0 129.0 l6.0 6.0 l12.0 -13.0" fill="none" stroke="#00cfff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="888.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#eef3ff" text-anchor="middle" >Security</text>
+  <text x="888.0" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >AppSec • Linux</text>
+  <text x="888.0" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >Auditoria</text>
+  <rect x="992" y="84" width="176" height="168" rx="14" fill="url(#card)" stroke="url(#accent)" stroke-opacity=".75" stroke-width="1.8"/>
+  <path d="M1054.0 146 h52 a11 11 0 0 0 1-22 a20 20 0 0 0-38-6 a14 14 0 0 0-15 28 Z" fill="none" stroke="#00cfff" stroke-width="3.5" stroke-linejoin="round"/>
+  <text x="1080.0" y="186" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#eef3ff" text-anchor="middle" >DevOps</text>
+  <text x="1080.0" y="214" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >Docker • GitHub</text>
+  <text x="1080.0" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="400" fill="#c7d2e8" text-anchor="middle" >Actions</text>
+</svg>
