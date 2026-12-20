@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Kawã Silva — Full Stack, Backend e Application Security</title>
+<desc id="desc">Banner cyberpunk escuro com linhas ciano e violeta e símbolo abstrato inspirado em uma serpente.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".55" stop-color="#0b1021"/><stop offset="1" stop-color="#130b25"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39f5ff"/><stop offset=".55" stop-color="#7c6cff"/><stop offset="1" stop-color="#d64dff"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#5deaff" stroke-opacity=".08" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/><rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<path d="M0 300H1200M0 58H1200" stroke="#42eaff" stroke-opacity=".25"/>
+<path d="M36 22h150M36 22v48M1164 338h-150m150 0v-48" fill="none" stroke="url(#neon)" stroke-width="3"/>
+<g opacity=".24" stroke="#39eaff" fill="none"><path d="M780 0L650 360M860 0L730 360M940 0L810 360M1020 0L890 360"/></g>
+<g transform="translate(885 177)" filter="url(#glow)" fill="none" stroke="url(#neon)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M105 -91c-59-44-147-14-150 49-3 49 55 73 99 49 38-21 34-73-4-88-34-13-69 13-60 45 7 23 37 30 53 12"/>
+ <path d="M44 -39c43 5 68 34 58 70-11 42-69 56-112 36-34-16-47-48-29-76"/>
+ <path d="M-33 57c-29 40-19 86 25 104 46 19 107-3 111-46 3-28-22-48-49-39"/>
+ <path d="M-44 -74l-20-26m42 18l4-32"/>
+</g>
+<g fill="#eafcff" font-family="Arial,Helvetica,sans-serif">
+ <text x="72" y="112" font-size="17" letter-spacing="6" fill="#54eaff">PORTFÓLIO • ENGENHARIA • SEGURANÇA</text>
+ <text x="68" y="190" font-size="62" font-weight="800" letter-spacing="1">KAWÃ SILVA</text>
+ <text x="72" y="235" font-size="23" fill="#b9c8df" letter-spacing="2">FULL STACK  /  BACKEND  /  APPLICATION SECURITY</text>
+ <text x="72" y="294" font-size="15" fill="#6defff" letter-spacing="4">BUILD  •  LEARN  •  SECURE  •  AUTOMATE</text>
+</g>
+<circle cx="1110" cy="64" r="4" fill="#42f5ff"/><circle cx="1130" cy="64" r="4" fill="#8d6bff"/><circle cx="1150" cy="64" r="4" fill="#db58ff"/>
+</svg>
